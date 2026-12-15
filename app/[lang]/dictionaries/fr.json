@@ -37,7 +37,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Un pseudonyme est généré par défaut ; vous pouvez le modifier. Évitez d'y inscrire votre nom ou d'autres informations personnelles."
+            "text": "Au premier lancement de l'application, celle-ci choisit et sauvegarde automatiquement un pseudonyme par défaut. Vous pouvez le modifier à tout moment et l'application sauvegarde vos modifications. Évitez d'y inscrire votre nom ou d'autres informations personnelles."
           }
         ]
       },
@@ -52,14 +52,14 @@
           {
             "type": "ul",
             "items": [
-              "le nom réseau technique, constitué du surnom du joueur et d'un nombre aléatoire ;",
-              "le surnom choisi par le joueur, ou un nom par défaut choisi lors de la première utilisation de l'application et sauvegardé localement ;",
+              "le nom réseau technique, constitué du pseudonyme du joueur et d'un nombre aléatoire ;",
+              "le pseudonyme sauvegardé localement, qu'il ait été choisi automatiquement au premier lancement ou modifié par le joueur ;",
               "l'adresse IP locale de votre appareil sur le réseau."
             ]
           },
           {
             "type": "p",
-            "text": "Ces données servent uniquement à vous permettre de trouver un adversaire et de jouer. Aucune de ces données n'est collectée ou transférée hors de votre téléphone par l'application. Rien ne permet de cibler précisément une personne physique, sauf si vous insérez vous-même de tels éléments dans le surnom que vous choisissez."
+            "text": "Ces données servent uniquement à vous permettre de trouver un adversaire et de jouer. Aucune de ces données n'est collectée ou transférée hors de votre téléphone par l'application. Rien ne permet de cibler précisément une personne physique, sauf si vous insérez vous-même de tels éléments dans le pseudonyme que vous choisissez."
           },
           {
             "type": "p",
@@ -78,18 +78,18 @@
           {
             "type": "ul",
             "items": [
-              "le nom réseau technique, constitué du surnom du joueur et d'un nombre aléatoire ;",
-              "le surnom choisi par le joueur, ou un nom par défaut choisi lors de la première utilisation de l'application et sauvegardé localement ;",
+              "le nom réseau technique, constitué du pseudonyme du joueur et d'un nombre aléatoire ;",
+              "le pseudonyme sauvegardé localement, qu'il ait été choisi automatiquement au premier lancement ou modifié par le joueur ;",
               "l'adresse IP locale des appareils sur le réseau."
             ]
           },
           {
             "type": "p",
-            "text": "Rien de tout cela ne permet de cibler précisément une personne physique, sauf si l'utilisateur insère lui-même de tels éléments dans le surnom qu'il choisit."
+            "text": "Rien de tout cela ne permet de cibler précisément une personne physique, sauf si l'utilisateur insère lui-même de tels éléments dans le pseudonyme qu'il choisit."
           },
           {
             "type": "p",
-            "text": "Ces échanges ne sont pas chiffrés et peuvent être observés par d'autres personnes ayant accès au réseau. L'adversaire reçoit votre surnom et peut conserver les résultats de la partie sur son appareil."
+            "text": "Ces échanges ne sont pas chiffrés et peuvent être observés par d'autres personnes ayant accès au réseau. L'adversaire reçoit votre pseudonyme et peut conserver les résultats de la partie sur son appareil."
           },
           {
             "type": "p",
@@ -149,11 +149,11 @@
           },
           {
             "type": "p",
-            "text": "Pour Corsaire, ces droits s'exercent directement dans l'application : le surnom peut être modifié à tout moment dans les paramètres ; les résultats et les données de reprise peuvent être supprimés à tout moment dans les paramètres."
+            "text": "Pour Corsaire, ces droits s'exercent directement dans l'application : le pseudonyme peut être modifié à tout moment dans les paramètres ; les résultats et les données de reprise peuvent être supprimés à tout moment dans les paramètres."
           },
           {
             "type": "p",
-            "text": "Vos données ne quittant pas votre appareil (hors échanges de jeu sur le réseau local), elles restent en votre possession permanente."
+            "text": "Les échanges de jeu ont lieu sur le réseau local, et un adversaire peut conserver votre pseudonyme et les résultats des parties sur son appareil."
           },
           {
             "type": "p",
@@ -175,7 +175,7 @@
           },
           {
             "type": "p",
-            "text": "Aucune donnée n'est collectée par un serveur sur Internet. Les parents peuvent à tout moment demander la suppression des données stockées sur l'appareil de l'enfant, soit via les paramètres de l'application, soit par courriel à eshome.fr@gmail.com."
+            "text": "Aucune donnée n'est collectée par un serveur sur Internet. Les parents peuvent à tout moment supprimer les résultats des parties et les données de reprise de l'appareil de l'enfant via les paramètres de l'application. Cette suppression n'efface pas les données qu'un adversaire a pu conserver sur son propre appareil."
           }
         ]
       },
@@ -185,7 +185,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "La sauvegarde Android (Android App Backup) et le transfert standard des données sont désactivés pour Corsaire. Certains outils de migration peuvent fonctionner différemment ; les sauvegardes créées auparavant ne sont pas automatiquement supprimées."
+            "text": "La sauvegarde Android (Android App Backup) et le transfert standard des données sont désactivés pour Corsaire. Certains outils de migration peuvent fonctionner différemment."
           }
         ]
       },
@@ -200,7 +200,7 @@
           {
             "type": "ul",
             "items": [
-              "identifiants (surnom, nom réseau technique) ;",
+              "identifiants (pseudonyme, nom réseau technique) ;",
               "informations de réseau (adresse IP locale) ;",
               "contenu de jeu (résultats des parties, progression)."
             ]
@@ -211,13 +211,16 @@
           },
           {
             "type": "p",
-            "text": "Vous pouvez demander la connaissance, la correction ou la suppression de vos informations : directement dans les paramètres de l'application, ou par courriel à eshome.fr@gmail.com."
+            "text": "Vous pouvez modifier votre pseudonyme et supprimer les résultats des parties et les données de reprise dans les paramètres de l'application. La suppression concerne uniquement votre appareil, pas les données que vos adversaires ont pu conserver sur les leurs. Vous pouvez nous contacter à eshome.fr@gmail.com pour toute question, mais nous ne pouvons pas accéder aux données stockées sur votre appareil ou ceux de vos adversaires, ni les modifier ou les supprimer."
           }
         ]
       }
     ]
   },
   "footer": {
-    "note": "Ce site web ne collecte aucune donnée et n'utilise aucun cookie ni outil de mesure d'audience."
+    "noteBeforeLink": "Ce site web utilise ",
+    "analyticsLinkText": "Vercel Analytics",
+    "analyticsLinkUrl": "https://vercel.com/analytics",
+    "noteAfterLink": " pour mesurer son audience."
   }
 }

@@ -102,7 +102,16 @@ export default async function Page({ params }: PageProps<"/[lang]">) {
 
       <footer className="border-t border-foreground/10 dark:border-foreground/15">
         <div className="mx-auto w-full max-w-3xl px-6 py-6">
-          <p className="text-sm text-foreground/60">{dict.footer.note}</p>
+          <p className="text-sm text-foreground/60">
+            {dict.footer.noteBeforeLink}
+            <a
+              href={dict.footer.analyticsLinkUrl}
+              className="underline underline-offset-4 hover:text-foreground"
+            >
+              {dict.footer.analyticsLinkText}
+            </a>
+            {dict.footer.noteAfterLink}
+          </p>
         </div>
       </footer>
     </div>

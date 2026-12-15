@@ -24,7 +24,12 @@ export interface Dictionary {
     intro: string
     sections: { id: string; heading: string; blocks: PolicyBlock[] }[]
   }
-  footer: { note: string }
+  footer: {
+    noteBeforeLink: string
+    analyticsLinkText: string
+    analyticsLinkUrl: string
+    noteAfterLink: string
+  }
 }
 
 export type Locale = keyof typeof dictionaries
