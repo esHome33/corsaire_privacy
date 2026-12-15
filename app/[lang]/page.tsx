@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { hasLocale, getDictionary, type Locale } from "./dictionaries";
@@ -16,13 +17,22 @@ export default async function Page({ params }: PageProps<"/[lang]">) {
     <div className="flex flex-col flex-1 bg-background font-sans text-foreground">
       <header className="border-b border-foreground/10 dark:border-foreground/15">
         <div className="mx-auto flex w-full max-w-3xl items-center justify-between px-6 py-4">
-          <div className="flex flex-col">
-            <span className="text-lg font-semibold tracking-tight">
-              {dict.site.appName}
-            </span>
-            <span className="text-sm text-foreground/60">
-              {dict.site.tagline}
-            </span>
+          <div className="flex items-center gap-3">
+            <Image
+              src="/applogo.png"
+              alt=""
+              width={48}
+              height={48}
+              className="shrink-0 rounded-lg"
+            />
+            <div className="flex flex-col">
+              <span className="text-lg font-semibold tracking-tight">
+                {dict.site.appName}
+              </span>
+              <span className="text-sm text-foreground/60">
+                {dict.site.tagline}
+              </span>
+            </div>
           </div>
           <Link
             href={`/${other}`}
