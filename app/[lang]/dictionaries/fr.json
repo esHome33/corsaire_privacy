@@ -1,0 +1,110 @@
+{
+  "metadata": {
+    "title": "Corsaire — Politique de confidentialité",
+    "description": "Politique de confidentialité du jeu Android Corsaire : données échangées sur le réseau local, données stockées sur l'appareil, conservation et suppression, sauvegarde et transfert."
+  },
+  "site": {
+    "appName": "Corsaire",
+    "tagline": "Bataille navale en réseau local pour Android",
+    "switchLanguage": "English",
+    "switchLanguageLabel": "Passer en anglais"
+  },
+  "policy": {
+    "title": "Politique de confidentialité",
+    "intro": "Corsaire est un jeu de bataille navale pour Android. Il permet à deux appareils connectés au même réseau local (Wi-Fi) de se découvrir et de jouer ensemble. Aucun compte n'est nécessaire.",
+    "sections": [
+      {
+        "id": "pseudonym",
+        "heading": "Pseudonyme",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Un pseudonyme est généré par défaut ; vous pouvez le modifier. Évitez d'y inscrire votre nom ou d'autres informations personnelles."
+          }
+        ]
+      },
+      {
+        "id": "network",
+        "heading": "Échanges sur le réseau local",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Pour découvrir un adversaire et jouer, Corsaire échange sur le réseau local les informations nécessaires au jeu, notamment :"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "votre pseudonyme ;",
+              "un identifiant de joueur ;",
+              "les adresses IP locales des appareils ;",
+              "les informations nécessaires à la découverte des adversaires disponibles sur le réseau et au déroulement d'une partie."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Ces échanges ne sont pas chiffrés et peuvent être observés par d'autres personnes ayant accès au réseau. L'adversaire reçoit votre pseudonyme et peut conserver les résultats de la partie sur son appareil."
+          },
+          {
+            "type": "p",
+            "text": "Les parties n'utilisent pas de serveur Corsaire sur Internet."
+          }
+        ]
+      },
+      {
+        "id": "storage",
+        "heading": "Données stockées sur votre appareil",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Sur Android, Corsaire conserve dans son stockage privé :"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "le pseudonyme ;",
+              "les préférences ;",
+              "un identifiant de joueur ;",
+              "les résultats des parties ;",
+              "les pseudonymes des adversaires."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Des données de reprise peuvent également contenir les noms et identifiants des joueurs ainsi que la progression de la partie. Les autres applications ordinaires ne peuvent normalement pas accéder directement à ces fichiers."
+          }
+        ]
+      },
+      {
+        "id": "retention",
+        "heading": "Conservation et suppression",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Les résultats sont conservés sans durée d'expiration automatique."
+          },
+          {
+            "type": "p",
+            "text": "Dans les paramètres, vous pouvez demander la suppression des résultats et des données de reprise ; le pseudonyme, les préférences et l'identifiant de découverte sont conservés."
+          },
+          {
+            "type": "p",
+            "text": "Cette suppression est locale à votre appareil : elle n'efface pas les données que l'adversaire a pu conserver sur son propre appareil."
+          }
+        ]
+      },
+      {
+        "id": "backup",
+        "heading": "Sauvegarde et transfert",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "La sauvegarde Android (Android App Backup) et le transfert standard des données sont désactivés pour Corsaire. Certains outils de migration peuvent fonctionner différemment ; les sauvegardes créées auparavant ne sont pas automatiquement supprimées."
+          }
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "note": "Ce site web ne collecte aucune donnée et n'utilise aucun cookie ni outil de mesure d'audience."
+  }
+}
