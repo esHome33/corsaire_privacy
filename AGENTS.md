@@ -43,9 +43,12 @@ pnpm lint   # eslint
 
 Toute affirmation de la page doit refléter exactement ce comportement :
 
+- Éditeur : **esHome33**, contact **eshome.fr@gmail.com** (toute question, exercice des droits). Public visé : personnes de **5 ans et plus**.
 - Bataille navale **entre deux appareils sur le même réseau local (LAN Wi-Fi)**. Aucun compte, aucun serveur Corsaire sur Internet.
 - Pseudonyme généré par défaut, modifiable ; il est conseillé d'éviter d'y mettre un nom ou des infos personnelles.
-- Pour découvrir un adversaire et jouer, l'app échange sur le LAN : pseudonyme, identifiant de joueur, adresses IP locales, informations nécessaires à la partie. **Échanges non chiffrés**, observables par d'autres personnes sur le réseau.
+- Pour découvrir un adversaire et jouer, circulent sur le LAN uniquement : le **nom réseau technique** (surnom du joueur + nombre aléatoire), le **surnom du joueur** (choisi ou nom par défaut de la première utilisation, sauvegardé localement) et l'**adresse IP locale**. **Échanges non chiffrés**, observables par d'autres personnes sur le réseau.
+- Rien de ces éléments ne permet de cibler précisément une personne physique, sauf si l'utilisateur insère lui-même de tels éléments dans son surnom.
+- **Aucune donnée n'est collectée ou transférée hors du téléphone par l'application** ; aucune vente ni partage de données.
 - L'adversaire reçoit le pseudonyme et peut conserver les résultats sur son appareil.
 - Stockage Android privé : pseudonyme, préférences, identifiant de joueur, résultats des parties, pseudonymes des adversaires. Les données de reprise peuvent contenir noms, identifiants et progression de la partie. Les autres applications n'y ont normalement pas accès.
 - Résultats conservés **sans expiration automatique**. L'utilisateur peut à tout moment supprimer les données stockées sur son appareil via les paramètres : la suppression efface les résultats et les données de reprise, mais conserve le pseudonyme, les préférences et l'identifiant de découverte.

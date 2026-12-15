@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Corsaire — Politique de confidentialité",
-    "description": "Politique de confidentialité du jeu Android Corsaire : données échangées sur le réseau local, données stockées sur l'appareil, conservation et suppression, sauvegarde et transfert."
+    "description": "Politique de confidentialité du jeu Android Corsaire : données échangées sur le réseau local, données stockées sur l'appareil, conservation et suppression, vos droits, sauvegarde et transfert."
   },
   "site": {
     "appName": "Corsaire",
@@ -18,6 +18,20 @@
     "intro": "Corsaire est un jeu de bataille navale pour Android. Il permet à deux appareils connectés au même réseau local (Wi-Fi) de se découvrir et de jouer ensemble. Aucun compte n'est nécessaire.",
     "sections": [
       {
+        "id": "controller",
+        "heading": "Éditeur et contact",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Corsaire est édité par esHome33."
+          },
+          {
+            "type": "p",
+            "text": "Contact : eshome.fr@gmail.com. Ce contact peut être utilisé pour toute question relative à la présente politique de confidentialité, à vos données ou à l'exercice de vos droits."
+          }
+        ]
+      },
+      {
         "id": "pseudonym",
         "heading": "Pseudonyme",
         "blocks": [
@@ -28,25 +42,54 @@
         ]
       },
       {
+        "id": "data",
+        "heading": "Données collectées et bases légales",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "L'application ne collecte que les données strictement nécessaires à son fonctionnement. Pour la découverte des adversaires sur le réseau local (Wi-Fi), Corsaire utilise uniquement :"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "le nom réseau technique, constitué du surnom du joueur et d'un nombre aléatoire ;",
+              "le surnom choisi par le joueur, ou un nom par défaut choisi lors de la première utilisation de l'application et sauvegardé localement ;",
+              "l'adresse IP locale de votre appareil sur le réseau."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Ces données servent uniquement à vous permettre de trouver un adversaire et de jouer. Aucune de ces données n'est collectée ou transférée hors de votre téléphone par l'application. Rien ne permet de cibler précisément une personne physique, sauf si vous insérez vous-même de tels éléments dans le surnom que vous choisissez."
+          },
+          {
+            "type": "p",
+            "text": "Au sens du RGPD, les traitements ont pour base légale l'exécution du service que vous demandez en lançant une partie : les échanges sur le réseau local et le stockage sur votre appareil sont nécessaires au déroulement du jeu."
+          }
+        ]
+      },
+      {
         "id": "network",
         "heading": "Échanges sur le réseau local",
         "blocks": [
           {
             "type": "p",
-            "text": "Pour découvrir un adversaire et jouer, Corsaire échange sur le réseau local les informations nécessaires au jeu, notamment :"
+            "text": "Pour découvrir un adversaire et jouer, Corsaire échange sur le réseau local les informations nécessaires au jeu :"
           },
           {
             "type": "ul",
             "items": [
-              "votre pseudonyme ;",
-              "un identifiant de joueur ;",
-              "les adresses IP locales des appareils ;",
-              "les informations nécessaires à la découverte des adversaires disponibles sur le réseau et au déroulement d'une partie."
+              "le nom réseau technique, constitué du surnom du joueur et d'un nombre aléatoire ;",
+              "le surnom choisi par le joueur, ou un nom par défaut choisi lors de la première utilisation de l'application et sauvegardé localement ;",
+              "l'adresse IP locale des appareils sur le réseau."
             ]
           },
           {
             "type": "p",
-            "text": "Ces échanges ne sont pas chiffrés et peuvent être observés par d'autres personnes ayant accès au réseau. L'adversaire reçoit votre pseudonyme et peut conserver les résultats de la partie sur son appareil."
+            "text": "Rien de tout cela ne permet de cibler précisément une personne physique, sauf si l'utilisateur insère lui-même de tels éléments dans le surnom qu'il choisit."
+          },
+          {
+            "type": "p",
+            "text": "Ces échanges ne sont pas chiffrés et peuvent être observés par d'autres personnes ayant accès au réseau. L'adversaire reçoit votre surnom et peut conserver les résultats de la partie sur son appareil."
           },
           {
             "type": "p",
@@ -84,7 +127,7 @@
         "blocks": [
           {
             "type": "p",
-            "text": "Les résultats sont conservés sans durée d'expiration automatique."
+            "text": "Les résultats sont conservés sans durée d'expiration automatique. Les données sont conservées jusqu'à leur suppression par vous dans les paramètres de l'application : c'est le critère de durée applicable."
           },
           {
             "type": "p",
@@ -97,12 +140,78 @@
         ]
       },
       {
+        "id": "rights",
+        "heading": "Vos droits",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Vous disposez des droits suivants sur les données vous concernant : accès, rectification, effacement, limitation, opposition et portabilité."
+          },
+          {
+            "type": "p",
+            "text": "Pour Corsaire, ces droits s'exercent directement dans l'application : le surnom peut être modifié à tout moment dans les paramètres ; les résultats et les données de reprise peuvent être supprimés à tout moment dans les paramètres."
+          },
+          {
+            "type": "p",
+            "text": "Vos données ne quittant pas votre appareil (hors échanges de jeu sur le réseau local), elles restent en votre possession permanente."
+          },
+          {
+            "type": "p",
+            "text": "Vous pouvez également nous écrire à eshome.fr@gmail.com ; nous répondons dans un délai d'un mois."
+          },
+          {
+            "type": "p",
+            "text": "Conformément au RGPD, vous avez le droit d'introduire une réclamation auprès de la CNIL (https://www.cnil.fr)."
+          }
+        ]
+      },
+      {
+        "id": "children",
+        "heading": "Mineurs",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Corsaire s'adresse aux personnes de 5 ans et plus. Pour les jeunes enfants, l'utilisation de l'application doit se faire sous la supervision d'un parent ou d'un adulte responsable."
+          },
+          {
+            "type": "p",
+            "text": "Aucune donnée n'est collectée par un serveur sur Internet. Les parents peuvent à tout moment demander la suppression des données stockées sur l'appareil de l'enfant, soit via les paramètres de l'application, soit par courriel à eshome.fr@gmail.com."
+          }
+        ]
+      },
+      {
         "id": "backup",
         "heading": "Sauvegarde et transfert",
         "blocks": [
           {
             "type": "p",
             "text": "La sauvegarde Android (Android App Backup) et le transfert standard des données sont désactivés pour Corsaire. Certains outils de migration peuvent fonctionner différemment ; les sauvegardes créées auparavant ne sont pas automatiquement supprimées."
+          }
+        ]
+      },
+      {
+        "id": "us-laws",
+        "heading": "Mentions pour les États-Unis (Californie et autres États)",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Pour les utilisateurs résidant aux États-Unis, et notamment en Californie, les catégories d'informations personnelles utilisées par Corsaire sont :"
+          },
+          {
+            "type": "ul",
+            "items": [
+              "identifiants (surnom, nom réseau technique) ;",
+              "informations de réseau (adresse IP locale) ;",
+              "contenu de jeu (résultats des parties, progression)."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Corsaire ne vend pas et ne partage pas vos informations personnelles avec des tiers. Les données restent sur votre téléphone ; seuls les échanges nécessaires au jeu transitent sur le réseau local entre les deux joueurs — ces échanges ne constituent ni une vente ni un partage au sens de la loi californienne (CCPA/CPRA)."
+          },
+          {
+            "type": "p",
+            "text": "Vous pouvez demander la connaissance, la correction ou la suppression de vos informations : directement dans les paramètres de l'application, ou par courriel à eshome.fr@gmail.com."
           }
         ]
       }
