@@ -17,6 +17,10 @@ export interface Dictionary {
   }
   policy: {
     title: string
+    effectiveLabel: string
+    effectiveDate: string
+    lastUpdatedLabel: string
+    lastUpdatedDate: string
     intro: string
     sections: { id: string; heading: string; blocks: PolicyBlock[] }[]
   }

@@ -11,6 +11,10 @@
   },
   "policy": {
     "title": "Politique de confidentialité",
+    "effectiveLabel": "Date d'application",
+    "effectiveDate": "13 décembre 2026",
+    "lastUpdatedLabel": "Dernière mise à jour",
+    "lastUpdatedDate": "15 décembre 2026",
     "intro": "Corsaire est un jeu de bataille navale pour Android. Il permet à deux appareils connectés au même réseau local (Wi-Fi) de se découvrir et de jouer ensemble. Aucun compte n'est nécessaire.",
     "sections": [
       {

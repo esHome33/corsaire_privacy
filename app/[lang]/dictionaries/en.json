@@ -11,6 +11,10 @@
   },
   "policy": {
     "title": "Privacy Policy",
+    "effectiveLabel": "Effective date",
+    "effectiveDate": "December 13, 2026",
+    "lastUpdatedLabel": "Last updated",
+    "lastUpdatedDate": "December 15, 2026",
     "intro": "Corsaire is a battleship game for Android. It lets two devices connected to the same local network (Wi-Fi) find each other and play together. No account is required.",
     "sections": [
       {

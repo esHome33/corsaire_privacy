@@ -38,6 +38,10 @@ export default async function Page({ params }: PageProps<"/[lang]">) {
         <h1 className="text-3xl font-semibold tracking-tight">
           {dict.policy.title}
         </h1>
+        <p className="mt-2 text-sm text-foreground/60">
+          {dict.policy.effectiveLabel} : {dict.policy.effectiveDate} —{" "}
+          {dict.policy.lastUpdatedLabel} : {dict.policy.lastUpdatedDate}
+        </p>
         <p className="mt-4 text-lg leading-8 text-foreground/70">
           {dict.policy.intro}
         </p>

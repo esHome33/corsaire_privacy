@@ -50,6 +50,7 @@ Toute affirmation de la page doit refléter exactement ce comportement :
 - Stockage Android privé : pseudonyme, préférences, identifiant de joueur, résultats des parties, pseudonymes des adversaires. Les données de reprise peuvent contenir noms, identifiants et progression de la partie. Les autres applications n'y ont normalement pas accès.
 - Résultats conservés **sans expiration automatique**. L'utilisateur peut à tout moment supprimer les données stockées sur son appareil via les paramètres : la suppression efface les résultats et les données de reprise, mais conserve le pseudonyme, les préférences et l'identifiant de découverte.
 - Cette suppression est **locale à l'appareil** : elle n'efface pas les données que l'adversaire a pu conserver sur son propre appareil. Les échanges sur le réseau se limitent strictement aux données nécessaires au jeu, dont notamment la découverte des adversaires disponibles sur le LAN Wi-Fi et le déroulement d'une partie de jeu.
+- Dates de la politique : applicable depuis le **13 décembre 2026** ; dernière mise à jour le **15 décembre 2026**.
 - **Sauvegarde Android** (Android app Backup) et transfert standard des données **désactivés** pour Corsaire. Certains outils de migration peuvent fonctionner différemment ; les anciennes sauvegardes ne sont pas automatiquement supprimées.
 
 ## Règles
