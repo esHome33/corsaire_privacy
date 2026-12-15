@@ -1,0 +1,4 @@
+overrides:
+  "eslint-plugin-import>eslint:peer": "^9 || ^10"
+  "eslint-plugin-jsx-a11y>eslint:peer": "^9 || ^10"
+  "eslint-plugin-react>eslint:peer": "^9 || ^10"
